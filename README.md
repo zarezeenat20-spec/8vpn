@@ -7,6 +7,33 @@
 
 [![Latest release](https://img.shields.io/github/v/release/clubapp8/8vpn?label=latest%20release&logo=github)](https://github.com/clubapp8/8vpn/releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-@Clubapp8-26A5E4?logo=telegram&logoColor=white)](https://t.me/Clubapp8)
+03:02:54  New network: saved gateway and server name cleared
+03:02:54  Starting core, attempt 1 of 3
+03:02:54  exec: aether --config /data/user/0/app.vpn8/files/aether/aether.toml --bind 127.0.0.1:1819 --tor-only --tor-dir /data/user/0/app.vpn8/files/aether/tor
+03:02:54  [2026-12-25T23:32:54.763Z INFO  aether] Aether v2.8.8
+03:02:54  [2026-12-25T23:32:54.772Z INFO  aether::sysprofile] [*] performance profile: Low (cpus=2 mem=7649MB); scan concurrency cap=4, udp socket buffer=256KB, netstack tcp buffers=256KB rx/128KB tx, netstack udp buffer=32KB, channel capacity=128, h2 windows=2048KB/4096KB
+03:02:54  [2026-12-25T23:32:54.804Z INFO  aether::tor::with_tor] [*] bootstrapping tor with no tunnel underneath it
+03:02:54  2026-12-25T23:32:54.840133Z  INFO tor_memquota::mtracker: Memory quota tracking initialised max=5.60 GiB low_water=4.20 GiB
+03:02:54  [2026-12-25T23:32:54.886Z INFO  aether::tor::with_tor] [*] tor reaching the network: 0%: connecting to the internet; not downloading
+03:02:54  2026-12-25T23:32:54.924380Z  INFO tor_dirmgr: Didn't get usable directory from cache.
+03:02:54  [2026-12-25T23:32:54.925Z INFO  aether::tor::with_tor] [*] tor reaching the network: 0%: connecting to the internet; directory is fetching a consensus
+03:02:54  2026-12-25T23:32:54.930396Z  INFO tor_dirmgr::bootstrap: 1: Looking for a consensus. attempt=1
+03:03:01  Waiting until Tor really carries traffic
+03:03:05  [2026-12-25T23:33:05.876Z INFO  aether::tor::with_tor] [*] tor reaching the network: 8%: handshaking with Tor relays; directory is fetching a consensus
+03:03:06  [2026-12-25T23:33:06.886Z INFO  aether::tor::with_tor] [*] tor reaching the network: 15%: connecting successfully; directory is fetching a consensus
+03:03:10  2026-12-25T23:33:10.516018Z  INFO tor_dirmgr::bootstrap: 1: Downloading certificates for consensus (we are missing 8/8). attempt=1
+03:03:10  [2026-12-25T23:33:10.516Z INFO  aether::tor::with_tor] [*] tor reaching the network: 36%: connecting successfully; directory is fetching authority certificates (0/8)
+03:03:11  [2026-12-25T23:33:11.004Z INFO  aether::tor::with_tor] [*] tor reaching the network: 45%: connecting successfully; directory is fetching authority certificates (8/8)
+03:03:11  2026-12-25T23:33:11.277246Z  INFO tor_dirmgr::bootstrap: 1: Downloading microdescriptors (we are missing 9997). attempt=1
+03:03:11  [2026-12-25T23:33:11.286Z INFO  aether::tor::with_tor] [*] tor reaching the network: 45%: connecting successfully; directory is fetching microdescriptors (0/9997)
+03:03:36  2026-12-25T23:33:36.620935Z  INFO tor_dirmgr: Marked consensus usable.
+03:03:36  [2026-12-25T23:33:36.629Z INFO  aether::tor::with_tor] [*] tor reaching the network: 100%: connecting successfully; directory is fetching microdescriptors (9997/9997)
+03:03:36  2026-12-25T23:33:36.650844Z  INFO tor_dirmgr: Directory is complete. attempt=1
+03:03:36  2026-12-25T23:33:36.651788Z  INFO tor_dirmgr: We have enough information to build circuits.
+03:03:36  [2026-12-25T23:33:36.651Z INFO  aether::tor::with_tor] [*] tor reaching the network: trying a way out through check.torproject.org:443
+03:03:36  [2026-12-25T23:33:36.651Z INFO  aether::tor::with_tor] [*] tor reaching the network: 100%: connecting successfully; directory is usable, fresh until 2026-12-26 00:00:00 UTC, and valid until 2026-12-26 02:00:00 UTC
+03:03:46  2026-12-25T23:33:46.652764Z  WARN tor_guardmgr::guard: Could not connect to guard [scrubbed]. Retrying in 29s 999ms 893us 846ns.
+03:03:46  2026-12-25T23:33:46.700149Z  WARN tor_guardmgr::guard: Could not connect to guard [scrubbed]. Retrying in 29s 999ms 990us 692ns.
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 ![Version](https://img.shields.io/badge/version-8.10-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Android%208%2B-3DDC84?logo=android&logoColor=white)
